@@ -19,6 +19,7 @@ func solvePart1() {
 	res := 1
 	nums := make(map[string]int)
 	for _, line := range lines {
+		line = strings.TrimSpace(line)
 		if line == "" {
 			continue
 		}
@@ -41,6 +42,7 @@ func solvePart2() {
 	res := 1
 	nums := make(map[string]int)
 	for _, line := range lines {
+		line = strings.TrimSpace(line)
 		if line == "" {
 			continue
 		}
